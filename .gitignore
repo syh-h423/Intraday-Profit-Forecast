@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 训练与评测产物
+runs/
+dist/
+_smoke/
+*.log
+
+# 数据：完整公开数据约 360 MB，不进仓库（见 data/README.md）
+data/public.parquet
+data/*.parquet
+!data/sample/*.parquet
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

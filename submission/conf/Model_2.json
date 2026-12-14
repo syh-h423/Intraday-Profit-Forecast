@@ -1,0 +1,81 @@
+{
+ "model": "SpatioTemporal",
+ "name": "Model_2",
+ "label": 2,
+ "hidden": 64,
+ "discrete_from": 83,
+ "groups": [
+  {
+   "label": 2,
+   "weight": 1.0,
+   "members": [
+    {
+     "window": 32,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 2.4506919924449284
+    },
+    {
+     "window": 32,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 3.5909183155673188
+    },
+    {
+     "window": 32,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 5.497826645773701
+    },
+    {
+     "window": 64,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 8.616912578256935
+    },
+    {
+     "window": 32,
+     "kind": "raw",
+     "arch": "tf",
+     "scale": 1.633187967455569
+    },
+    {
+     "window": 32,
+     "kind": "raw",
+     "arch": "tf",
+     "scale": 3.52354013974342
+    }
+   ]
+  },
+  {
+   "label": 1,
+   "weight": 0.3,
+   "members": [
+    {
+     "window": 16,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 2.629037126461044
+    },
+    {
+     "window": 16,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 2.6460731291691224
+    },
+    {
+     "window": 16,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 4.217338784078761
+    },
+    {
+     "window": 16,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 1.709895143136052
+    }
+   ]
+  }
+ ]
+}

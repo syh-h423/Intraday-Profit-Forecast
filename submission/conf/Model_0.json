@@ -1,0 +1,33 @@
+{
+ "model": "SpatioTemporal",
+ "name": "Model_0",
+ "label": 0,
+ "hidden": 64,
+ "discrete_from": 83,
+ "groups": [
+  {
+   "label": 0,
+   "weight": 1.0,
+   "members": [
+    {
+     "window": 16,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 2.1270708467628547
+    },
+    {
+     "window": 16,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 2.0996817227856335
+    },
+    {
+     "window": 16,
+     "kind": "raw",
+     "arch": "gru",
+     "scale": 2.144127419620539
+    }
+   ]
+  }
+ ]
+}

@@ -12,11 +12,11 @@ from _paths import data_path  # noqa: E402
 
 DATA = str(data_path())
 
-# 这份审计针对完整公开数据（20 个交易日）。自带样本只有 1 天，跑它只会得到一堆
+# 这份审计针对完整数据（20 个以上交易日）。自带样本只有 1 天，跑它只会得到一堆
 # "每日 code 数不足"之类的 FAIL，让人误以为数据有问题，所以先挡一下。
 if len(pl.scan_parquet(DATA).select(pl.col("date").unique()).collect()) < 20:
     raise SystemExit(
-        f"audit_data.py 需要完整公开数据（20 个交易日），当前 {DATA} 天数不足。\n"
+        f"audit_data.py 需要完整数据（20 个以上交易日），当前 {DATA} 天数不足。\n"
         "把 public.parquet 放到 data/public.parquet，或设置环境变量 INTRADAY_DATA。"
     )
 
